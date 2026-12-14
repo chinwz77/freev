@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: ridge79.nookandladle.xyz
+  server: 168.113.137.79
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
